@@ -4,4 +4,7 @@ matplotlib
 seaborn
 statsmodels
 notebook
+yfinance
+requests
+openpyxl
 scipy
