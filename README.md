@@ -1,6 +1,6 @@
 # Estadística Avanzada
 
-Proyectos y talleres del bloque 2 de Stats for AI sobre regresión múltiple y análisis de series de tiempo.
+Proyectos y Workshops del bloque 2 de Stats for AI sobre regresión múltiple y análisis de series de tiempo.
 
 ## Proyectos
 
