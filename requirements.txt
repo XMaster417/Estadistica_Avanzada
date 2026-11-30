@@ -8,3 +8,8 @@ yfinance
 requests
 openpyxl
 scipy
+scikit-learn
+INEGIpy==2.0.0
+nbformat
+nbclient
+lxml==6.2.0
